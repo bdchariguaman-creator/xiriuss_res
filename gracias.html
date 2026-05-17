@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gracias | Xiriuss</title>
+
+    <meta http-equiv="refresh" content="4;url=index.html">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root{
+            --gold: #C9A84C;
+            --gold-light: #E8D5A3;
+            --text-light: rgba(255,255,255,0.8);
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            overflow:hidden;
+            font-family:'Jost', sans-serif;
+            position:relative;
+            background:#1f1a1a;
+        }
+
+        /* FONDO */
+
+        .bg-image{
+            position:absolute;
+            inset:0;
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            z-index:0;
+        }
+
+        .overlay{
+            position:absolute;
+            inset:0;
+            background:linear-gradient(
+                135deg,
+                rgba(20,20,20,0.78),
+                rgba(58,46,46,0.72),
+                rgba(201,168,76,0.18)
+            );
+            z-index:1;
+        }
+
+        /* EFECTO DE LUZ */
+
+        .blur-light{
+            position:absolute;
+            width:420px;
+            height:420px;
+            border-radius:50%;
+            background:rgba(255,255,255,0.08);
+            filter:blur(90px);
+            top:-120px;
+            right:-120px;
+            z-index:1;
+        }
+
+        /* CARD */
+
+        .mensaje-exito{
+            position:relative;
+            z-index:2;
+
+            width:90%;
+            max-width:620px;
+
+            padding:70px 50px;
+
+            border-radius:32px;
+
+            background:rgba(255,255,255,0.10);
+
+            backdrop-filter:blur(18px);
+
+            border:1px solid rgba(255,255,255,0.15);
+
+            box-shadow:0 20px 60px rgba(0,0,0,0.25);
+
+            text-align:center;
+
+            color:white;
+        }
+
+        /* ICONO */
+
+        .check{
+            width:90px;
+            height:90px;
+
+            margin:0 auto 30px;
+
+            border-radius:50%;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+            font-size:40px;
+
+            color:white;
+
+            background:linear-gradient(
+                135deg,
+                var(--gold),
+                var(--gold-light)
+            );
+
+            box-shadow:0 10px 35px rgba(201,168,76,0.35);
+        }
+
+        h1{
+            font-family:'Cormorant Garamond', serif;
+            font-size:clamp(42px, 6vw, 68px);
+            font-style:italic;
+            margin-bottom:18px;
+            line-height:1;
+        }
+
+        .main-text{
+            font-size:17px;
+            line-height:1.8;
+            color:var(--text-light);
+            max-width:480px;
+            margin:auto;
+        }
+
+        .redirect{
+            margin-top:25px;
+            font-size:13px;
+            letter-spacing:.08em;
+            color:rgba(255,255,255,0.55);
+        }
+
+        /* BOTON */
+
+        .btn-home{
+            display:inline-block;
+
+            margin-top:35px;
+
+            padding:15px 38px;
+
+            text-decoration:none;
+
+            border:1px solid rgba(255,255,255,0.25);
+
+            background:rgba(255,255,255,0.10);
+
+            backdrop-filter:blur(10px);
+
+            color:white;
+
+            border-radius:50px;
+
+            letter-spacing:.12em;
+
+            text-transform:uppercase;
+
+            font-size:12px;
+
+            transition:.35s ease;
+        }
+
+        .btn-home:hover{
+            background:var(--gold);
+            border-color:var(--gold);
+            transform:translateY(-4px);
+            box-shadow:0 10px 25px rgba(201,168,76,0.35);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .mensaje-exito{
+                padding:55px 28px;
+            }
+
+            .check{
+                width:75px;
+                height:75px;
+                font-size:34px;
+            }
+
+            .main-text{
+                font-size:15px;
+            }
+
+            .btn-home{
+                width:100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- IMAGEN DE FONDO -->
+    <img src="img/portada.jpg" alt="Xiriuss" class="bg-image">
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- EFECTO -->
+    <div class="blur-light"></div>
+
+    <!-- CARD -->
+    <div class="mensaje-exito">
+
+        <div class="check">
+            ✓
+        </div>
+
+        <h1>
+            ¡Gracias por registrarte!
+        </h1>
+
+        <p class="main-text">
+            Hemos recibido tus datos correctamente.
+            Gracias por confiar en Xiriuss.
+            Tú y yo tenemos estilo.
+        </p>
+
+        <p class="redirect">
+            Serás redirigido automáticamente al inicio en unos segundos...
+        </p>
+
+        <a href="index.html" class="btn-home">
+            Volver al inicio
+        </a>
+
+    </div>
+
+</body>
+</html>
